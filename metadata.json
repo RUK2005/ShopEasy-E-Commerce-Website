@@ -1,0 +1,6 @@
+{
+  "name": "ShopEasy",
+  "description": "ShopEasy e-commerce storefront with product search, category filtering, shopping cart, checkout, printable GST invoice, Google sign-in, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
